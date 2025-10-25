@@ -1,0 +1,6 @@
+name.firstName,name.lastName,age,address.line1,address.line2,address.city,address.state,gender,hobbies,salary
+Rohit,Prasad,35,A-563 Rakshak Society,New Pune Road,Pune,Maharashtra,male,"cricket, coding",85000
+Ananya,Sharma,28,12 Green Park,Near Mall,Delhi,Delhi,female,"reading, dancing",62000
+Vikram,Patil,17,Plot 5B,Main Street,Nashik,Maharashtra,male,"football, gaming",10000
+Sunita,Iyer,45,Flat 22,Church Street,Bangalore,Karnataka,female,"cooking, yoga",92000
+Ramesh,Kulkarni,61,House 9,Lane 4,Hyderabad,Telangana,male,"gardening, reading",78000
